@@ -19,7 +19,7 @@
   <category citation-format="note"/>
   <category field="law"/>
   <summary>This style is based on the citation guidelines of Onlinekommentar (German edition, February 2025). Swiss court decisions are formatted by the juris-ch-de style module.</summary>
-  <updated>2026-12-19T00:00:00+00:00</updated>
+  <updated>2026-12-20T00:00:00+00:00</updated>
   <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   <!-- For this style, the author (Noam Schank) has written a manual (in German) which can be requested by e-mail. -->
  </info>
@@ -465,7 +465,7 @@
          <if match="any" variable="volume">
           <group delimiter=", ">
            <group delimiter=" ">
-            <text variable="container-title-short"/>
+            <text variable="container-title" form="short"/>
             <number variable="volume"/>
             <date date-parts="year" form="text" variable="issued" prefix="(" suffix=")"/>
            </group>
@@ -475,7 +475,7 @@
          <else-if match="any" variable="issue">
           <group delimiter=", ">
            <group delimiter=" ">
-            <text variable="container-title-short"/>
+            <text variable="container-title" form="short"/>
             <group>
              <number variable="issue"/>
              <date date-parts="year" form="text" variable="issued" prefix="/"/>
@@ -487,7 +487,7 @@
          <else>
           <group delimiter=", ">
            <group delimiter=" ">
-            <text variable="container-title-short"/>
+            <text variable="container-title" form="short"/>
             <date date-parts="year" form="text" variable="issued"/>
            </group>
            <text macro="page-with-label"/>
